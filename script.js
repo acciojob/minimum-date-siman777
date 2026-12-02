@@ -1,6 +1,19 @@
 function minDate(dates) {
-  //write you code here
+  let n=dates.length;
+	let index=infi
+	let x=infinity;
+	for(let i=0;i<n;i++){
+		let date=dates[i].split("/").map(Number);
+		let num=date[0]*12*30+date[1]*30+date[2];
+		if(x<num){
+			x=num;
+			index=i;
+		}
+	}
+	return dates[index];
 }
+
+
 
 // Do not change the code
 
