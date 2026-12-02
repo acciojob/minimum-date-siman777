@@ -5,7 +5,7 @@ function minDate(dates) {
 	for(let i=0;i<n;i++){
 		let date=dates[i].split("/").map(Number);
 		let num=date[0]*12*30+date[1]*30+date[2];
-		if(x<num){
+		if(x>num){
 			x=num;
 			index=i;
 		}
