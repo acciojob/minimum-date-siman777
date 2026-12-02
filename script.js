@@ -1,6 +1,6 @@
 function minDate(dates) {
   let n=dates.length;
-	let index=infi
+	let index=0;
 	let x=infinity;
 	for(let i=0;i<n;i++){
 		let date=dates[i].split("/").map(Number);
